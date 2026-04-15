@@ -1,0 +1,9 @@
+{
+  "projeto": "CNC Controller",
+  "versao": "1.0.0",
+  "parametros": {
+    "velocidade": 1000,
+    "aceleracao": 500,
+    "temperatura": 22.5
+  }
+}
